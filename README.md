@@ -17,6 +17,20 @@ conversacional de IA para una empresa real de charters.
 | Mensajería | WhatsApp |
 | Deploy (costo 0) | Neon (base) · Render (backend) · GitHub Pages (web) |
 
+**Demo web:** [martiherenu1.github.io/ProyectoVanFull](https://martiherenu1.github.io/ProyectoVanFull/)
+
+## Equipo
+
+Martiniano Hereñú, Facundo Barrientos y Martín Defez. Desde el 13/10/2026 los tres desarrollan, repartidos por
+tipo de usuario (frontend y backend de cada parte). Detalle en
+[`REPARTO-PC2.md`](Documentos/Sesiones/PC2/REPARTO-PC2.md).
+
+| Integrante | Área |
+|---|---|
+| Martiniano Hereñú | Pasajero: autenticación y roles, perfil, servicios y disponibilidad, tarifas, reservas y lista de espera, y el agente de IA AG-01 (`/chat`). También la CI, los datos de prueba y el despliegue de la demo |
+| Martín Defez | Chofer y viaje en curso: inicio y fin del viaje, posiciones GPS, abordajes y ausencias. Hasta el PC1, el análisis, los casos de uso, UML/C4 y el DER |
+| Facundo Barrientos | Administración: viajes y asignaciones, cuenta corriente, deuda, pagos, comprobantes y Mercado Pago |
+
 **Principio de arquitectura:** la IA no accede a la base de datos; sólo llama *tools* de FastAPI, que
 gobierna auth, permisos, cupos, reglas de negocio y pagos.
 
